@@ -63,9 +63,9 @@ client.on('messageCreate', async (message) => {
             .setTitle('--- SUNUCULARIMIZ ---')
             .setColor(0x000000)
             .addFields(
-                { name: 'Server 1', value: 'discord.gg/1', inline: true },
-                { name: 'Server 2', value: 'discord.gg/2', inline: true },
-                { name: 'Server 3', value: 'discord.gg/3', inline: true }
+                { name: 'İstanbul Gaming', value: 'discord.gg/istanbulgaming', inline: true },
+                { name: 'Z Gun', value: 'discord.gg/zgun', inline: true },
+                { name: 'PornHub', value: 'www.pornhub.com', inline: true }
             );
         message.channel.send({ embeds: [embed] });
     }
